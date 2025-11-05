@@ -113,6 +113,7 @@ Finally, update the code snippet above to fix it.
 
 ### Response 3
 
+
  ### Definition of 'this'
 
    The `this` keyword allows you to access data from the objects that are holding them. That means that you can access data from outside the current method. `this` allows you to access data from a scope above your current scope.
